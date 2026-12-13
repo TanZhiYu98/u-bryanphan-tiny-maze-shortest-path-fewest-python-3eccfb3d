@@ -1,0 +1,6 @@
+# Tiny Maze
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d.svg)
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/TanZhiYu98/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/rank.svg)
+![](https://make.fun/badge/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/TanZhiYu98/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d/reward.svg)
+<https://make.fun/bounty/u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d>
+Shortest path, fewest bytes.
